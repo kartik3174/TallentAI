@@ -453,8 +453,8 @@ FAISS_INDEX_PATH=faiss_index.bin
 
 # 👨‍💻 Developed By
 
-**KARTIK SINGH**
-**SHUBHAM KUMAR**
+**KARTIK SINGH**,
+**SHUBHAM KUMAR**,
 **RAKSHITA PRADHAN**
 
 AI & Data Science Engineer
