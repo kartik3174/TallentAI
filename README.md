@@ -457,7 +457,7 @@ FAISS_INDEX_PATH=faiss_index.bin
 **SHUBHAM KUMAR**,
 **RAKSHITA PRADHAN**
 
-AI & Data Science Engineer
+AI & Data Science Engineer And Cyber security
 
 Built for the **Data & AI Challenge** using Artificial Intelligence, Semantic Search, and Explainable AI.
 
